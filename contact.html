@@ -1,0 +1,1493 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Contact ZAYNIII COLLECTION — Personal assistance via WhatsApp (+92 312 3774418) or Daraz, open Monday to Sunday with delivery across Pakistan.">
+  <title>Contact Us | ZAYNIII COLLECTION</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      --navy: #0f172a;
+      --navy-deep: #070b14;
+      --gold: #eab308;
+      --gold-bright: #facc15;
+      --daraz: #f85606;
+      --wa-green: #16a34a;
+      --bg-page: #f5f7fb;
+      --bg-card: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #526075;
+      --border: #e2e8f0;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+      --shadow-sm: 0 2px 10px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 16px 34px rgba(15, 23, 42, 0.11);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg-page);
+      color: var(--text-main);
+      overflow-x: hidden;
+      line-height: 1.65;
+      font-size: 15px;
+    }
+
+    h1, h2, h3, h4 { letter-spacing: -0.02em; color: var(--text-main); }
+    a { text-decoration: none; color: inherit; }
+    button, input, select, textarea { font-family: inherit; }
+
+    .container { width: min(1340px, 94%); margin: 0 auto; }
+
+    /* Scroll Reveal Animation */
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s var(--ease), transform 0.65s var(--ease);
+    }
+    .reveal-item.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @keyframes heroFloat {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-4px); }
+    }
+
+    @keyframes pillColorShift {
+      0%, 100% {
+        background: linear-gradient(135deg, #fffbeb, #fef3c7);
+        border-color: var(--gold);
+        color: #92400e;
+      }
+      50% {
+        background: linear-gradient(135deg, #fff7ed, #ffedd5);
+        border-color: var(--daraz);
+        color: #9a3412;
+      }
+    }
+
+    /* Top Bar */
+    .top-bar {
+      background: var(--navy-deep);
+      color: #cbd5e1;
+      font-size: 0.78rem;
+      padding: 7px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .top-bar .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .top-quick-links {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: #e2e8f0;
+      font-weight: 500;
+    }
+
+    .top-quick-links a:hover { color: var(--gold-bright); }
+    .top-quick-links .daraz-orange-link {
+      color: #ff6b2b;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .top-right-delivery {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .shipping-note {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--gold-bright);
+      font-weight: 600;
+    }
+
+    .top-pakistan-phone {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      color: #4ade80;
+      font-weight: 700;
+    }
+
+    /* Main Header */
+    .main-header {
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 0;
+      position: sticky;
+      top: 0;
+      z-index: 800;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand-link { display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; }
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: var(--navy-deep);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 1rem;
+      transition: transform 0.25s var(--ease);
+    }
+    .brand-link:hover .brand-mark { transform: scale(1.05) rotate(-2deg); }
+
+    .brand-text strong { display: block; font-size: 1.05rem; font-weight: 800; line-height: 1.1; }
+    .brand-text span {
+      display: block;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: #b45309;
+      text-transform: uppercase;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .btn-wa {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--wa-green);
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 0.82rem;
+      padding: 9px 14px;
+      border-radius: 9px;
+      transition: transform 0.2s var(--ease);
+    }
+    .btn-wa:hover { transform: translateY(-2px); }
+
+    .btn-daraz {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--daraz);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 9px 14px;
+      border-radius: 9px;
+      transition: transform 0.2s var(--ease);
+    }
+    .btn-daraz:hover { transform: translateY(-2px); }
+
+    @media (max-width: 680px) { .btn-label { display: none; } }
+
+    /* Nav Strip */
+    .nav-strip {
+      background: var(--navy);
+      color: #f8fafc;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .nav-strip-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      min-height: 44px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .nav-links::-webkit-scrollbar { display: none; }
+    .nav-links a {
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: #e2e8f0;
+      white-space: nowrap;
+      padding: 11px 0;
+      border-bottom: 2px solid transparent;
+      transition: color 0.2s var(--ease), border-color 0.2s var(--ease);
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--gold-bright);
+      border-bottom-color: var(--gold-bright);
+    }
+
+    .nav-daraz-link {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #ff6b2b;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    /* Hero Banner */
+    .hero-wrap { padding: 18px 0 10px; }
+    .hero-banner {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      min-height: 380px;
+      background-image: url('https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1400&q=80');
+      background-size: cover;
+      background-position: center;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-overlay {
+      width: 100%;
+      min-height: 380px;
+      padding: clamp(24px, 5vw, 52px);
+      background: linear-gradient(95deg, rgba(9, 14, 26, 0.9) 0%, rgba(15, 23, 42, 0.76) 58%, rgba(15, 23, 42, 0.38) 100%);
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-content { max-width: 680px; color: #ffffff; }
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--gold-bright);
+      color: var(--navy-deep);
+      font-weight: 700;
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 11px;
+      border-radius: 6px;
+      margin-bottom: 12px;
+      animation: heroFloat 3.6s ease-in-out infinite;
+    }
+
+    .hero-content h1 {
+      margin: 0 0 12px;
+      color: #ffffff;
+      font-size: clamp(1.9rem, 3.8vw, 2.9rem);
+      line-height: 1.14;
+      font-weight: 800;
+    }
+
+    .hero-content p {
+      margin: 0 0 22px;
+      color: #e2e8f0;
+      font-size: 0.98rem;
+      max-width: 58ch;
+    }
+
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: var(--navy-deep);
+      font-weight: 700;
+      font-size: 0.84rem;
+      padding: 11px 20px;
+      border-radius: 999px;
+      border: 0;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      transition: transform 0.22s var(--ease), box-shadow 0.22s var(--ease);
+    }
+
+    .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(234, 179, 8, 0.32); }
+
+    .btn-light {
+      background: #ffffff;
+      color: var(--navy-deep);
+      font-weight: 700;
+      font-size: 0.84rem;
+      padding: 11px 18px;
+      border-radius: 999px;
+      border: 0;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      transition: transform 0.22s var(--ease);
+    }
+
+    .btn-light:hover { transform: translateY(-2px); }
+
+    /* Sections */
+    .sec-wrap { padding: 20px 0; }
+    .sec-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: clamp(22px, 3.4vw, 32px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .sec-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .sec-head h2 {
+      margin: 0 0 4px;
+      font-size: 1.4rem;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .sec-head p { margin: 0; color: var(--text-muted); font-size: 0.9rem; }
+
+    .contact-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1.5px solid var(--gold);
+      background: #fffbeb;
+      color: #92400e;
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 8px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+      animation: pillColorShift 3.2s ease-in-out infinite;
+      transition: transform 0.24s var(--ease), box-shadow 0.24s var(--ease), background 0.24s var(--ease), color 0.24s var(--ease), border-color 0.24s var(--ease);
+    }
+
+    .contact-pill:hover {
+      animation: none;
+      transform: translateY(-3px) scale(1.04);
+      background: linear-gradient(135deg, var(--gold-bright), var(--daraz));
+      border-color: var(--daraz);
+      color: #ffffff;
+      box-shadow: 0 10px 22px rgba(248, 86, 6, 0.28);
+    }
+
+    /* Contact Main Grid */
+    .contact-main-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 22px;
+      align-items: start;
+    }
+
+    @media (max-width: 900px) { .contact-main-grid { grid-template-columns: 1fr; } }
+
+    .contact-info-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .contact-info-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .contact-info-card span {
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+    }
+
+    .contact-info-card strong {
+      font-size: 0.96rem;
+      color: var(--navy);
+    }
+
+    .contact-form-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 22px;
+    }
+
+    .form-row-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    @media (max-width: 600px) { .form-row-2 { grid-template-columns: 1fr; } }
+
+    .field-group { margin-bottom: 14px; }
+    .field-group label {
+      display: block;
+      font-size: 0.84rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--navy);
+    }
+
+    .field-group input,
+    .field-group select,
+    .field-group textarea {
+      width: 100%;
+      border: 1.5px solid var(--border);
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 10px 12px;
+      font-size: 0.88rem;
+      color: var(--text-main);
+      outline: none;
+    }
+
+    .field-group input:focus,
+    .field-group select:focus,
+    .field-group textarea:focus { border-color: var(--gold); }
+
+    .wa-live-preview {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--wa-green);
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-bottom: 14px;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .wa-live-preview strong { display: block; color: var(--navy); font-size: 0.8rem; margin-bottom: 3px; }
+
+    /* Slider Controls */
+    .slider-controls {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .slider-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      color: var(--navy);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: background 0.2s var(--ease), border-color 0.2s var(--ease), transform 0.2s var(--ease);
+    }
+
+    .slider-btn:hover {
+      background: #fffbeb;
+      border-color: var(--gold);
+      transform: scale(1.06);
+    }
+
+    .slider-dots {
+      display: flex;
+      justify-content: center;
+      gap: 7px;
+      margin-top: 14px;
+    }
+
+    .slider-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      border: 0;
+      background: #cbd5e1;
+      cursor: pointer;
+      padding: 0;
+      transition: width 0.25s var(--ease), background 0.25s var(--ease);
+    }
+
+    .slider-dot.active {
+      width: 22px;
+      background: var(--gold);
+    }
+
+    /* Auto-Sliding Track (Every 3 Seconds) */
+    .cards-slider-track {
+      display: grid;
+      grid-auto-flow: column;
+      grid-auto-columns: calc(33.333% - 12px);
+      gap: 18px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      scrollbar-width: none;
+      padding: 4px 2px 10px;
+    }
+
+    .cards-slider-track::-webkit-scrollbar { display: none; }
+
+    @media (max-width: 960px) {
+      .cards-slider-track { grid-auto-columns: calc(50% - 9px); }
+    }
+    @media (max-width: 600px) {
+      .cards-slider-track { grid-auto-columns: 100%; }
+    }
+
+    /* Channel / Highlight Card */
+    .channel-card {
+      scroll-snap-align: start;
+      background: #ffffff;
+      border: 1px solid #e6ecf5;
+      border-radius: 15px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.05);
+      transition: transform 0.28s var(--ease), border-color 0.28s var(--ease), box-shadow 0.28s var(--ease);
+    }
+
+    .channel-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--gold);
+      box-shadow: var(--shadow-md);
+    }
+
+    .channel-card h3 { margin: 0; font-size: 1.02rem; font-weight: 700; }
+    .channel-card p { margin: 0; font-size: 0.86rem; color: var(--text-muted); }
+
+    /* Interactive Interest Pills */
+    .interest-pills {
+      display: flex;
+      gap: 9px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+
+    .int-pill {
+      border: 1.5px solid var(--border);
+      background: #ffffff;
+      color: var(--text-main);
+      font-weight: 600;
+      font-size: 0.8rem;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s var(--ease);
+    }
+
+    .int-pill:hover { border-color: var(--gold); }
+    .int-pill.active {
+      background: #fffbeb;
+      border-color: var(--gold);
+      color: #92400e;
+      font-weight: 700;
+    }
+
+    /* FAQ */
+    .faq-list { display: flex; flex-direction: column; gap: 10px; }
+    .faq-item { border: 1px solid var(--border); border-radius: 11px; background: #ffffff; overflow: hidden; }
+    .faq-btn {
+      width: 100%;
+      border: 0;
+      background: transparent;
+      padding: 14px 16px;
+      text-align: left;
+      font-weight: 600;
+      font-size: 0.92rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+    }
+
+    .faq-body { display: none; padding: 0 16px 14px; font-size: 0.88rem; color: var(--text-muted); }
+    .faq-item.open .faq-body { display: block; }
+
+    /* CTA Box */
+    .cta-banner {
+      background: linear-gradient(135deg, var(--navy-deep), var(--navy));
+      color: #ffffff;
+      border-radius: 18px;
+      padding: clamp(24px, 4vw, 40px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+      box-shadow: var(--shadow-md);
+    }
+
+    .cta-banner h2 { margin: 6px 0 6px; color: #ffffff; font-size: clamp(1.4rem, 2.6vw, 2rem); }
+    .cta-banner p { margin: 0; color: #cbd5e1; font-size: 0.92rem; max-width: 52ch; }
+
+    /* Footer */
+    .main-footer {
+      background: var(--navy-deep);
+      color: #cbd5e1;
+      padding: 46px 0 24px;
+      margin-top: 18px;
+    }
+
+    .footer-top-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1fr;
+      gap: 32px;
+      padding-bottom: 34px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    @media (max-width: 900px) { .footer-top-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .footer-top-grid { grid-template-columns: 1fr; } }
+
+    .footer-brand-lockup {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .footer-circle-badge {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 25%, #262626, #0d0d0d 75%);
+      border: 1px solid rgba(250, 204, 21, 0.25);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold-bright);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+    }
+
+    .footer-circle-badge .badge-monogram {
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      line-height: 1;
+    }
+
+    .footer-circle-badge .badge-sub {
+      font-size: 0.38rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-top: 2px;
+      color: #fde047;
+    }
+
+    .footer-wordmark-main {
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 1.18rem;
+      letter-spacing: 0.14em;
+      line-height: 1.1;
+      display: block;
+      margin-top: 4px;
+    }
+
+    .footer-wordmark-sub {
+      color: var(--gold-bright);
+      font-weight: 600;
+      font-size: 0.56rem;
+      letter-spacing: 0.34em;
+      text-transform: uppercase;
+      display: block;
+      margin-top: 3px;
+    }
+
+    .footer-col-title {
+      margin: 0 0 14px;
+      color: #ffffff;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .footer-col-list a {
+      display: block;
+      font-size: 0.86rem;
+      color: #94a3b8;
+      margin-bottom: 10px;
+      font-weight: 500;
+      transition: color 0.2s var(--ease);
+    }
+
+    .footer-col-list a:hover { color: #ffffff; }
+
+    .footer-bottom-row {
+      padding-top: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.76rem;
+      color: #64748b;
+    }
+
+    /* Floating Dock + AI Drawer */
+    .floating-dock {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 950;
+      display: flex;
+      align-items: flex-end;
+      gap: 12px;
+    }
+
+    .dock-stack { display: flex; flex-direction: column; align-items: center; gap: 11px; }
+    .dock-circle {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      border: 0;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 1px;
+      color: #ffffff;
+      transition: transform 0.25s var(--ease);
+    }
+
+    .dock-circle:hover { transform: translateY(-4px) scale(1.08); }
+    .dock-wa-btn { background: #25d366; color: #ffffff; }
+    .dock-daraz-btn { background: #f85606; color: #ffffff; font-size: 0.66rem; font-weight: 800; }
+    .dock-ai-btn { background: linear-gradient(135deg, #2563eb, #06b6d4); color: #ffffff; font-size: 0.68rem; font-weight: 800; }
+
+    .ai-drawer {
+      width: min(360px, calc(100vw - 88px));
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+      display: none;
+      flex-direction: column;
+    }
+
+    .ai-drawer.open { display: flex; }
+    .ai-drawer-head {
+      background: var(--navy);
+      color: #ffffff;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-weight: 700;
+      font-size: 0.88rem;
+    }
+
+    .ai-drawer-body {
+      padding: 12px;
+      max-height: 270px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      background: #f8fafc;
+      font-size: 0.84rem;
+    }
+
+    .msg-bot {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 11px;
+      white-space: pre-line;
+    }
+
+    .msg-user {
+      align-self: flex-end;
+      background: var(--navy);
+      color: #ffffff;
+      border-radius: 10px;
+      padding: 8px 11px;
+      max-width: 85%;
+    }
+
+    .ai-drawer-form { display: flex; border-top: 1px solid var(--border); background: #ffffff; }
+    .ai-drawer-form input { flex: 1; border: 0; padding: 10px 12px; outline: none; font-size: 0.84rem; }
+    .ai-drawer-form button { border: 0; background: var(--gold); color: var(--navy-deep); font-weight: 700; padding: 0 14px; cursor: pointer; }
+  </style>
+</head>
+<body id="top">
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-quick-links">
+        <a href="contact.html" data-page-key="contact"><i data-lucide="phone" style="width:12px;height:12px;display:inline;vertical-align:-1px;"></i> Contact</a> |
+        <a href="services.html" data-page-key="services"><i data-lucide="sparkles" style="width:12px;height:12px;display:inline;vertical-align:-1px;"></i> Services</a> |
+        <a href="testimonials.html" data-page-key="testimonials"><i data-lucide="star" style="width:12px;height:12px;display:inline;vertical-align:-1px;"></i> Testimonials</a> |
+        <a href="https://s.daraz.pk/s.28nfg" target="_blank" rel="noopener noreferrer" class="daraz-orange-link"><i data-lucide="shopping-bag" style="width:12px;height:12px;"></i> Daraz</a>
+      </div>
+
+      <div class="top-right-delivery">
+        <div class="shipping-note">
+          <i data-lucide="truck" style="width:14px;height:14px;"></i>
+          <span>Nationwide Delivery Across Pakistan</span>
+        </div>
+        <a href="https://wa.me/923123774418?text=Hello%21%20I%20want%20to%20order%20from%20ZAYNIII%20COLLECTION." target="_blank" rel="noopener noreferrer" class="top-pakistan-phone">
+          <i data-lucide="phone" style="width:13px;height:13px;"></i>
+          <span>+92 312 3774418</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="main-header">
+    <div class="container header-inner">
+      <a href="index.html" data-page-key="home" class="brand-link">
+        <div class="brand-mark">ZC</div>
+        <div class="brand-text">
+          <strong>ZAYNIII</strong>
+          <span>COLLECTION</span>
+        </div>
+      </a>
+
+      <div class="header-actions">
+        <a href="https://wa.me/923123774418?text=Hello%21%20I%20want%20to%20order%20from%20ZAYNIII%20COLLECTION." target="_blank" rel="noopener noreferrer" class="btn-wa">
+          <i data-lucide="message-circle" style="width:15px;height:15px;"></i>
+          <span class="btn-label">WhatsApp</span>
+        </a>
+        <a href="https://s.daraz.pk/s.28nfg" target="_blank" rel="noopener noreferrer" class="btn-daraz">
+          <i data-lucide="shopping-bag" style="width:15px;height:15px;"></i>
+          <span class="btn-label">Daraz</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation Strip -->
+  <nav class="nav-strip" aria-label="Primary Navigation">
+    <div class="container nav-strip-inner">
+      <div class="nav-links" id="siteNavLinks">
+        <a href="index.html" data-page-key="home">Home</a>
+        <a href="about.html" data-page-key="about">About</a>
+        <a href="portfolio.html" data-page-key="portfolio">Portfolio</a>
+        <a href="process.html" data-page-key="process">Process</a>
+        <a href="services.html" data-page-key="services">Services</a>
+        <a href="testimonials.html" data-page-key="testimonials">Testimonials</a>
+        <a href="why-us.html" data-page-key="why-us">Why Us</a>
+        <a href="faq.html" data-page-key="faq">FAQ</a>
+        <a class="active" href="contact.html" data-page-key="contact">Contact</a>
+      </div>
+      <a href="https://s.daraz.pk/s.28nfg" target="_blank" rel="noopener noreferrer" class="nav-daraz-link">
+        <span>Daraz Link</span>
+        <i data-lucide="arrow-up-right" style="width:14px;height:14px;"></i>
+      </a>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero-wrap">
+      <div class="container">
+        <div class="hero-banner reveal-item">
+          <div class="hero-overlay">
+            <div class="hero-content">
+              <span class="hero-eyebrow">GET IN TOUCH · CONTACT US</span>
+              <h1>Let’s Talk Style.</h1>
+              <p>Personal assistance is one message away. Tell us what you are looking for and our team will help you explore the right ZAYNIII options.</p>
+              <div class="hero-actions">
+                <a href="#contact-form-section" class="btn-gold">
+                  <span>Send a Message</span>
+                  <i data-lucide="arrow-right" style="width:15px;height:15px;"></i>
+                </a>
+                <a href="https://wa.me/923123774418?text=Hello%21%20I%20want%20to%20order%20from%20ZAYNIII%20COLLECTION." target="_blank" rel="noopener noreferrer" class="btn-light">
+                  <span>Chat on WhatsApp</span>
+                  <i data-lucide="message-circle" style="width:15px;height:15px;"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Details & WhatsApp Form -->
+    <section class="sec-wrap" id="contact-form-section">
+      <div class="container">
+        <div class="sec-card reveal-item">
+          <div class="sec-head">
+            <div>
+              <h2><i data-lucide="message-circle" style="width:22px;height:22px;color:#16a34a;"></i> Personal Assistance Is One Message Away</h2>
+              <p>Fill out your details below or reach out directly via WhatsApp or Daraz.</p>
+            </div>
+            <span class="contact-pill">Get in Touch</span>
+          </div>
+
+          <div class="contact-main-grid">
+            <div>
+              <p style="margin:0;color:var(--text-muted);font-size:0.92rem;">
+                Tell us what you are looking for and our team will help you explore the right ZAYNIII options for men, women, kids, accessories, or personal styling.
+              </p>
+
+              <div class="contact-info-stack">
+                <div class="contact-info-card">
+                  <span>WhatsApp / Phone</span>
+                  <strong><a href="https://wa.me/923123774418?text=Hello%21%20I%20want%20to%20order%20from%20ZAYNIII%20COLLECTION." target="_blank" rel="noopener noreferrer">+92 312 3774418</a></strong>
+                </div>
+                <div class="contact-info-card">
+                  <span>Brand</span>
+                  <strong>ZAYNIII COLLECTION</strong>
+                </div>
+                <div class="contact-info-card">
+                  <span>Availability</span>
+                  <strong>Monday — Sunday</strong>
+                </div>
+                <div class="contact-info-card">
+                  <span>Online Storefront</span>
+                  <strong><a href="https://s.daraz.pk/s.28nfg" target="_blank" rel="noopener noreferrer" style="color:#f85606;">Daraz Official Link</a></strong>
+                </div>
+              </div>
+            </div>
+
+            <form class="contact-form-card" id="contactForm">
+              <div class="interest-pills" id="interestQuickPills">
+                <button type="button" class="int-pill active" data-interest="Women’s collection">Women’s collection</button>
+                <button type="button" class="int-pill" data-interest="Men’s collection">Men’s collection</button>
+                <button type="button" class="int-pill" data-interest="Kids’ collection">Kids’ collection</button>
+                <button type="button" class="int-pill" data-interest="Accessories">Accessories</button>
+                <button type="button" class="int-pill" data-interest="Personal styling">Personal styling</button>
+              </div>
+
+              <div class="form-row-2">
+                <div class="field-group">
+                  <label for="contactName">Your Name</label>
+                  <input id="contactName" name="name" type="text" placeholder="Enter your name" required>
+                </div>
+                <div class="field-group">
+                  <label for="contactPhone">Phone Number</label>
+                  <input id="contactPhone" name="phone" type="tel" placeholder="+92 3XX XXXXXXX" required>
+                </div>
+              </div>
+
+              <div class="field-group">
+                <label for="contactInterest">I Am Interested In</label>
+                <select id="contactInterest" name="interest">
+                  <option value="Women’s collection">Women’s collection</option>
+                  <option value="Men’s collection">Men’s collection</option>
+                  <option value="Kids’ collection">Kids’ collection</option>
+                  <option value="Accessories">Accessories</option>
+                  <option value="Personal styling">Personal styling</option>
+                </select>
+              </div>
+
+              <div class="field-group">
+                <label for="contactMessage">Message</label>
+                <textarea id="contactMessage" name="message" rows="3" placeholder="Tell us what you are looking for" required></textarea>
+              </div>
+
+              <div class="wa-live-preview">
+                <strong>WhatsApp Message Preview</strong>
+                <span id="contactWaPreviewText">Hello! I am interested in Women’s collection.</span>
+              </div>
+
+              <div class="hero-actions">
+                <button type="submit" class="btn-wa" style="border:0;border-radius:999px;padding:11px 20px;cursor:pointer;">
+                  <i data-lucide="send" style="width:15px;height:15px;"></i>
+                  <span>Send via WhatsApp</span>
+                </button>
+                <a href="https://s.daraz.pk/s.28nfg" target="_blank" rel="noopener noreferrer" class="btn-daraz" style="border-radius:999px;padding:11px 18px;">
+                  <span>Open Daraz</span>
+                </a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Auto-Sliding Ways to Connect (Every 3 Seconds) -->
+    <section class="sec-wrap">
+      <div class="container">
+        <div class="sec-card reveal-item">
+          <div class="sec-head">
+            <div>
+              <h2><i data-lucide="sparkles" style="width:22px;height:22px;color:#d97706;"></i> Ways to Connect</h2>
+              <p>Cards auto-slide every 3 seconds.</p>
+            </div>
+            <div class="slider-controls">
+              <button type="button" class="slider-btn" id="connPrevBtn" aria-label="Previous connection card">
+                <i data-lucide="chevron-left" style="width:16px;height:16px;"></i>
+              </button>
+              <button type="button" class="slider-btn" id="connNextBtn" aria-label="Next connection card">
+                <i data-lucide="chevron-right" style="width:16px;height:16px;"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="cards-slider-track" id="connectTrack">
+            <article class="channel-card">
+              <h3>WhatsApp Assistance</h3>
+              <p>Message +92 312 3774418 directly for inquiries, styling, and orders.</p>
+            </article>
+
+            <article class="channel-card">
+              <h3>Daraz Storefront</h3>
+              <p>Browse and shop online anytime via our official Daraz link.</p>
+            </article>
+
+            <article class="channel-card">
+              <h3>Open Monday — Sunday</h3>
+              <p>Available throughout the week to help you choose with ease.</p>
+            </article>
+
+            <article class="channel-card">
+              <h3>Nationwide Delivery</h3>
+              <p>Delivering across Pakistan with personal attention at every step.</p>
+            </article>
+          </div>
+
+          <div class="slider-dots" id="connectDots"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact FAQ -->
+    <section class="sec-wrap">
+      <div class="container">
+        <div class="sec-card reveal-item">
+          <div class="sec-head">
+            <div>
+              <h2><i data-lucide="help-circle" style="width:22px;height:22px;color:var(--navy);"></i> Contact &amp; Ordering FAQ</h2>
+              <p>Quick answers before you send your message.</p>
+            </div>
+          </div>
+
+          <div class="faq-list">
+            <div class="faq-item open">
+              <button type="button" class="faq-btn">
+                <span>What happens after I click Send via WhatsApp?</span>
+                <i data-lucide="chevron-down" style="width:16px;height:16px;"></i>
+              </button>
+              <div class="faq-body">
+                Your name, phone number, selected interest, and message are formatted into a WhatsApp message to +92 312 3774418 so our team can assist you directly.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-btn">
+                <span>Are you available on weekends?</span>
+                <i data-lucide="chevron-down" style="width:16px;height:16px;"></i>
+              </button>
+              <div class="faq-body">
+                Yes, ZAYNIII COLLECTION is available Monday through Sunday.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-btn">
+                <span>Can I order across Pakistan?</span>
+                <i data-lucide="chevron-down" style="width:16px;height:16px;"></i>
+              </button>
+              <div class="faq-body">
+                Yes, we support delivery across Pakistan through WhatsApp and Daraz.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ready CTA -->
+    <section class="sec-wrap">
+      <div class="container">
+        <div class="cta-banner reveal-item">
+          <div>
+            <span class="hero-eyebrow" style="margin-bottom:8px;">START YOUR CONVERSATION</span>
+            <h2>Experience the ZAYNIII collection.</h2>
+            <p>Connect on WhatsApp (+92 312 3774418) or visit our Daraz store for thoughtful options across Pakistan.</p>
+          </div>
+          <div class="hero-actions">
+            <a href="https://wa.me/923123774418?text=Hello%21%20I%20want%20to%20order%20from%20ZAYNIII%20COLLECTION." target="_blank" rel="noopener noreferrer" class="btn-gold">Chat on WhatsApp</a>
+            <a href="https://s.daraz.pk/s.28nfg" target="_blank" rel="noopener noreferrer" class="btn-daraz" style="border-radius:999px;padding:11px 18px;">Daraz</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div>
+          <div class="footer-brand-lockup">
+            <div class="footer-circle-badge" aria-hidden="true">
+              <span class="badge-monogram">ZC</span>
+              <span class="badge-sub">COLLECTION</span>
+            </div>
+            <div>
+              <span class="footer-wordmark-main">ZAYNIII</span>
+              <span class="footer-wordmark-sub">COLLECTION</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-col-list">
+          <h4 class="footer-col-title">EXPLORE</h4>
+          <a href="index.html" data-page-key="home">Home</a>
+          <a href="about.html" data-page-key="about">About</a>
+          <a href="services.html" data-page-key="services">Services</a>
+          <a href="portfolio.html" data-page-key="portfolio">Collection</a>
+        </div>
+
+        <div class="footer-col-list">
+          <h4 class="footer-col-title">INFORMATION</h4>
+          <a href="why-us.html" data-page-key="why-us">Why Us</a>
+          <a href="faq.html" data-page-key="faq">FAQ</a>
+        </div>
+
+        <div class="footer-col-list">
+          <h4 class="footer-col-title">CONTACT</h4>
+          <a href="https://wa.me/923123774418?text=Hello%21%20I%20want%20to%20order%20from%20ZAYNIII%20COLLECTION." target="_blank" rel="noopener noreferrer">+92 312 3774418</a>
+          <a href="https://wa.me/923123774418?text=Hello%21%20I%20want%20to%20order%20from%20ZAYNIII%20COLLECTION." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom-row">
+        <span>© 2026 ZAYNIII COLLECTION</span>
+        <span>Premium lifestyle, thoughtfully crafted.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Dock: AI + DARAZ + WhatsApp -->
+  <div class="floating-dock">
+    <div class="ai-drawer" id="aiDrawer" role="dialog" aria-label="ZAYNIII AI Assistant">
+      <div class="ai-drawer-head">
+        <span>ZAYNIII COLLECTION AI</span>
+        <button type="button" id="aiCloseBtn" style="border:0;background:transparent;color:#fff;font-size:1rem;cursor:pointer;" aria-label="Close AI drawer">✕</button>
+      </div>
+      <div class="ai-drawer-body" id="aiBody">
+        <div class="msg-bot">Assalam-o-Alaikum! Main bilkul theek hoon, aap kaise hain? Aap mujh se contact number, availability (Monday — Sunday), ya Pakistan delivery ke baray mein pooch sakte hain.</div>
+      </div>
+      <form class="ai-drawer-form" id="aiForm">
+        <input type="text" id="aiInput" placeholder="Ask contact, hours, delivery..." required>
+        <button type="submit">Send</button>
+      </form>
+    </div>
+
+    <div class="dock-stack">
+      <button type="button" class="dock-circle dock-ai-btn" id="aiToggleBtn" aria-label="Open ZAYNIII AI Assistant">
+        <i data-lucide="sparkles" style="width:17px;height:17px;"></i>
+        <span>AI</span>
+      </button>
+      <a href="https://s.daraz.pk/s.28nfg" target="_blank" rel="noopener noreferrer" class="dock-circle dock-daraz-btn" aria-label="Open Daraz Store">
+        <i data-lucide="shopping-bag" style="width:16px;height:16px;"></i>
+        <span>DARAZ</span>
+      </a>
+      <a href="https://wa.me/923123774418?text=Hello%21%20I%20want%20to%20order%20from%20ZAYNIII%20COLLECTION." target="_blank" rel="noopener noreferrer" class="dock-circle dock-wa-btn" aria-label="Open WhatsApp">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+          <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.6 5.96L0 24l6.3-1.65a11.88 11.88 0 0 0 5.76 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.48-8.42zM12.07 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.23-.37a9.84 9.84 0 0 1-1.51-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.89-9.91 9.89zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.11 3.22 5.11 4.52.71.31 1.27.49 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      const WA_NUMBER = '923123774418';
+      const DARAZ_URL = 'https://s.daraz.pk/s.28nfg';
+
+      // Central page registry: jab naye pages banayen to yahan add karte jayen
+      const SITE_PAGES = {
+        home: 'index.html',
+        about: 'about.html',
+        portfolio: 'portfolio.html',
+        process: 'process.html',
+        services: 'services.html',
+        testimonials: 'testimonials.html',
+        'why-us': 'why-us.html',
+        faq: 'faq.html',
+        contact: 'contact.html'
+      };
+
+      document.querySelectorAll('[data-page-key]').forEach(link => {
+        const key = link.getAttribute('data-page-key');
+        if (key && SITE_PAGES[key]) {
+          link.setAttribute('href', SITE_PAGES[key]);
+        }
+      });
+
+      // Scroll reveal animations
+      const revealEls = document.querySelectorAll('.reveal-item');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        revealEls.forEach(el => observer.observe(el));
+      } else {
+        revealEls.forEach(el => el.classList.add('is-visible'));
+      }
+
+      // Reusable 3-second auto-sliding track helper
+      const createAutoSlider = ({ trackId, dotsId, prevId, nextId }) => {
+        const track = document.getElementById(trackId);
+        const dotsWrap = dotsId ? document.getElementById(dotsId) : null;
+        const prevBtn = prevId ? document.getElementById(prevId) : null;
+        const nextBtn = nextId ? document.getElementById(nextId) : null;
+        if (!track) return;
+
+        const cards = Array.from(track.children);
+        const getStep = () => (cards[0]?.getBoundingClientRect().width || 300) + 18;
+        let autoTimer = null;
+
+        const getActiveIndex = () => {
+          if (!cards.length) return 0;
+          const step = getStep();
+          return Math.min(cards.length - 1, Math.max(0, Math.round(track.scrollLeft / Math.max(1, step))));
+        };
+
+        const syncDots = () => {
+          if (!dotsWrap) return;
+          const activeIdx = getActiveIndex();
+          Array.from(dotsWrap.querySelectorAll('.slider-dot')).forEach((d, i) => {
+            d.classList.toggle('active', i === activeIdx);
+          });
+        };
+
+        const slideToIndex = (idx) => {
+          if (!cards.length) return;
+          const wrapped = ((idx % cards.length) + cards.length) % cards.length;
+          const step = getStep();
+          const maxScroll = Math.max(0, track.scrollWidth - track.clientWidth);
+          const targetLeft = wrapped === 0 ? 0 : Math.min(maxScroll, wrapped * step);
+          track.scrollTo({ left: targetLeft, behavior: 'smooth' });
+        };
+
+        const slideNext = () => {
+          if (!cards.length) return;
+          const maxScroll = Math.max(0, track.scrollWidth - track.clientWidth);
+          if (maxScroll <= 2) return;
+          if (track.scrollLeft >= maxScroll - 6) {
+            track.scrollTo({ left: 0, behavior: 'smooth' });
+          } else {
+            slideToIndex(getActiveIndex() + 1);
+          }
+        };
+
+        const stopAuto = () => {
+          if (autoTimer) {
+            clearInterval(autoTimer);
+            autoTimer = null;
+          }
+        };
+
+        const startAuto = () => {
+          stopAuto();
+          autoTimer = setInterval(slideNext, 3000);
+        };
+
+        if (dotsWrap && cards.length > 0) {
+          dotsWrap.innerHTML = cards.map((_, idx) =>
+            `<button type="button" class="slider-dot ${idx === 0 ? 'active' : ''}" data-index="${idx}" aria-label="Slide ${idx + 1}"></button>`
+          ).join('');
+
+          dotsWrap.querySelectorAll('.slider-dot').forEach(dot => {
+            dot.addEventListener('click', () => {
+              slideToIndex(Number(dot.dataset.index || 0));
+              startAuto();
+            });
+          });
+
+          track.addEventListener('scroll', syncDots, { passive: true });
+        }
+
+        prevBtn?.addEventListener('click', () => {
+          slideToIndex(getActiveIndex() - 1);
+          startAuto();
+        });
+
+        nextBtn?.addEventListener('click', () => {
+          slideNext();
+          startAuto();
+        });
+
+        track.addEventListener('mouseenter', stopAuto);
+        track.addEventListener('mouseleave', startAuto);
+        track.addEventListener('touchstart', stopAuto, { passive: true });
+        track.addEventListener('touchend', startAuto, { passive: true });
+
+        startAuto();
+      };
+
+      createAutoSlider({
+        trackId: 'connectTrack',
+        dotsId: 'connectDots',
+        prevId: 'connPrevBtn',
+        nextId: 'connNextBtn'
+      });
+
+      // Contact form WhatsApp message builder
+      const contactForm = document.getElementById('contactForm');
+      const nameInput = document.getElementById('contactName');
+      const phoneInput = document.getElementById('contactPhone');
+      const interestSelect = document.getElementById('contactInterest');
+      const messageInput = document.getElementById('contactMessage');
+      const previewSpan = document.getElementById('contactWaPreviewText');
+
+      const buildWaMessage = () => {
+        const n = (nameInput?.value || '').trim();
+        const p = (phoneInput?.value || '').trim();
+        const intr = interestSelect?.value || 'Women’s collection';
+        const msg = (messageInput?.value || '').trim();
+
+        const parts = ['Hello!'];
+        if (n) parts.push(`Name: ${n}`);
+        if (p) parts.push(`Phone: ${p}`);
+        parts.push(`Interested in: ${intr}`);
+        if (msg) parts.push(`Message: ${msg}`);
+        return parts.join(' | ');
+      };
+
+      const refreshPreview = () => {
+        if (previewSpan) previewSpan.textContent = buildWaMessage();
+      };
+
+      document.querySelectorAll('#interestQuickPills .int-pill').forEach(pill => {
+        pill.addEventListener('click', () => {
+          const val = pill.dataset.interest || 'Women’s collection';
+          if (interestSelect) interestSelect.value = val;
+          document.querySelectorAll('#interestQuickPills .int-pill').forEach(b => b.classList.toggle('active', b === pill));
+          refreshPreview();
+        });
+      });
+
+      nameInput?.addEventListener('input', refreshPreview);
+      phoneInput?.addEventListener('input', refreshPreview);
+      interestSelect?.addEventListener('change', () => {
+        const cur = interestSelect.value;
+        document.querySelectorAll('#interestQuickPills .int-pill').forEach(b => {
+          b.classList.toggle('active', b.dataset.interest === cur);
+        });
+        refreshPreview();
+      });
+      messageInput?.addEventListener('input', refreshPreview);
+
+      contactForm?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const waUrl = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(buildWaMessage())}`;
+        window.open(waUrl, '_blank', 'noopener,noreferrer');
+      });
+
+      // FAQ accordion
+      document.querySelectorAll('.faq-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          btn.parentElement?.classList.toggle('open');
+        });
+      });
+
+      // AI Drawer
+      const aiDrawer = document.getElementById('aiDrawer');
+      const aiToggleBtn = document.getElementById('aiToggleBtn');
+      const aiCloseBtn = document.getElementById('aiCloseBtn');
+      const aiForm = document.getElementById('aiForm');
+      const aiInput = document.getElementById('aiInput');
+      const aiBody = document.getElementById('aiBody');
+
+      aiToggleBtn?.addEventListener('click', () => aiDrawer?.classList.toggle('open'));
+      aiCloseBtn?.addEventListener('click', () => aiDrawer?.classList.remove('open'));
+
+      const addChatMsg = (text, sender) => {
+        if (!aiBody) return;
+        const el = document.createElement('div');
+        el.className = sender === 'user' ? 'msg-user' : 'msg-bot';
+        el.textContent = text;
+        aiBody.appendChild(el);
+        aiBody.scrollTop = aiBody.scrollHeight;
+      };
+
+      const respondContact = (question) => {
+        const q = question.trim().toLowerCase();
+
+        if (/\b(owner|personal|address|cnic|password|bank|private|who owns|malik)\b/i.test(q) || q.includes('پرسنل') || q.includes('ذاتی')) {
+          return 'Main kisi ki bhi personal ya private detail share nahi kar sakta. Aap mujh se hamare WhatsApp number (+92 312 3774418), availability (Monday — Sunday), ya Pakistan delivery ke baray mein pooch sakte hain.';
+        }
+
+        const isGreeting = /\b(salam|assalam|hi|hello|hey|aoa)\b/i.test(q) || q.includes('سلام') || q.includes('حال');
+        if (isGreeting && !/\b(contact|phone|whatsapp|number|hours|availability|monday|sunday|delivery|pakistan|daraz)\b/i.test(q)) {
+          return 'Wa Alaikum Assalam! Main bilkul theek hoon, shukriya. Aap kaise hain? Batayein, aapko hamare contact details ya Pakistan delivery ke baray mein kya jaanna hai?';
+        }
+
+        if (/\b(deliver|delivery|shipping|online|pakistan|city|shehar)\b/i.test(q) || q.includes('پہنچا') || q.includes('پاکستان') || q.includes('ڈیلیوری')) {
+          return `Ji haan, ZAYNIII COLLECTION poore Pakistan mein delivery karta hai. Aap WhatsApp (+92 312 3774418) ya Daraz ke zariye order kar sakte hain. Daraz link: ${DARAZ_URL}`;
+        }
+
+        if (/\b(contact|phone|whatsapp|number|hours|availability|monday|sunday)\b/i.test(q)) {
+          return 'Aap hamare WhatsApp / Phone (+92 312 3774418) par Monday — Sunday rabta kar sakte hain ya upar form ke zariye WhatsApp message bhej sakte hain.';
+        }
+
+        return 'Main aapke saath hamare contact details, Monday — Sunday availability, aur poore Pakistan mein delivery ke baray mein info share kar sakta hoon.';
+      };
+
+      aiForm?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const text = (aiInput?.value || '').trim();
+        if (!text) return;
+        addChatMsg(text, 'user');
+        addChatMsg(respondContact(text), 'bot');
+        if (aiInput) aiInput.value = '';
+      });
+
+      if (window.lucide) window.lucide.createIcons();
+    })();
+  </script>
+</body>
+</html>

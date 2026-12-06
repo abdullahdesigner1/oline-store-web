@@ -1,0 +1,23 @@
+backend:
+  name: github
+  repo: your-username/your-repo-name
+  branch: main
+  auth_type: pkce
+  app_id: your-github-oauth-client-id
+
+media_folder: "assets"
+public_folder: "/assets"
+
+collections:
+  - name: "products"
+    label: "Products"
+    folder: "_posts"
+    create: true
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Publish Date", name: "date", widget: "datetime" }
+      - { label: "Featured Image", name: "thumbnail", widget: "image", required: false }
+      - { label: "Price", name: "price", widget: "string" }
+      - { label: "Category", name: "category", widget: "select", options: ["Watch & Clock", "Women", "Kids & Footwear", "Accessories", "Home Essentials"] }
+      - { label: "Description", name: "body", widget: "markdown" }

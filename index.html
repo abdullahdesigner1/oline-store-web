@@ -1,0 +1,1804 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="ZAYNIII COLLECTION — Watches & Clocks, Women, Kids & Footwear, Accessories, and Home Essentials.">
+  <title>ZAYNIII COLLECTION | Official Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <style>
+    :root {
+      --navy: #0f172a;
+      --navy-deep: #070b14;
+      --gold: #eab308;
+      --gold-bright: #facc15;
+      --daraz: #f85606;
+      --wa-green: #16a34a;
+      --bg-page: #f5f7fb;
+      --bg-card: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #526075;
+      --border: #e2e8f0;
+      --danger: #dc2626;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+      --shadow-sm: 0 2px 10px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 16px 34px rgba(15, 23, 42, 0.11);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg-page);
+      color: var(--text-main);
+      overflow-x: hidden;
+      line-height: 1.55;
+      font-size: 15px;
+    }
+
+    body.detail-mode .top-bar,
+    body.detail-mode .main-header,
+    body.detail-mode .nav-strip,
+    body.detail-mode #storefrontMain,
+    body.detail-mode .main-footer,
+    body.detail-mode .floating-dock {
+      display: none !important;
+    }
+
+    h1, h2, h3, h4 { letter-spacing: -0.02em; color: var(--text-main); }
+    a { text-decoration: none; color: inherit; }
+    button, input, select, textarea { font-family: inherit; }
+
+    .container { width: min(1340px, 94%); margin: 0 auto; }
+
+    /* Top Bar */
+    .top-bar {
+      background: var(--navy-deep);
+      color: #cbd5e1;
+      font-size: 0.78rem;
+      padding: 7px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .top-bar .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .top-quick-links {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: #e2e8f0;
+      font-weight: 500;
+    }
+
+    .top-quick-links a:hover { color: var(--gold-bright); }
+    .top-quick-links .daraz-orange-link {
+      color: #ff6b2b;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .top-right-delivery {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .shipping-note {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--gold-bright);
+      font-weight: 600;
+    }
+
+    .top-pakistan-phone {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      color: #4ade80;
+      font-weight: 700;
+    }
+
+    /* Main Header */
+    .main-header {
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+      padding: 12px 0;
+      position: sticky;
+      top: 0;
+      z-index: 800;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand-link { display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; }
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: var(--navy-deep);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 1rem;
+    }
+
+    .brand-text strong { display: block; font-size: 1.05rem; font-weight: 800; line-height: 1.1; }
+    .brand-text span {
+      display: block;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      color: #b45309;
+      text-transform: uppercase;
+    }
+
+    .search-box {
+      flex: 1;
+      max-width: 420px;
+      display: flex;
+      align-items: center;
+      background: #f1f5f9;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 999px;
+      padding: 3px 4px 3px 16px;
+      transition: all 0.2s var(--ease);
+    }
+
+    .search-box:focus-within {
+      background: #ffffff;
+      border-color: var(--gold);
+      box-shadow: 0 0 0 4px rgba(234, 179, 8, 0.14);
+    }
+
+    .search-box input {
+      flex: 1;
+      min-width: 0;
+      border: 0;
+      background: transparent;
+      outline: none;
+      font-size: 0.88rem;
+      color: var(--text-main);
+    }
+
+    .search-submit {
+      width: 35px;
+      height: 35px;
+      border-radius: 50%;
+      border: 0;
+      background: var(--navy);
+      color: var(--gold-bright);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    .btn-wa {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--wa-green);
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 0.82rem;
+      padding: 9px 14px;
+      border-radius: 9px;
+    }
+
+    .btn-daraz {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--daraz);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 9px 14px;
+      border-radius: 9px;
+    }
+
+    @media (max-width: 980px) { .search-box { display: none; } }
+    @media (max-width: 680px) { .btn-label { display: none; } }
+
+    /* Nav Strip */
+    .nav-strip {
+      background: var(--navy);
+      color: #f8fafc;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .nav-strip-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      min-height: 44px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .nav-links::-webkit-scrollbar { display: none; }
+    .nav-links a {
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: #e2e8f0;
+      white-space: nowrap;
+      padding: 11px 0;
+      border-bottom: 2px solid transparent;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--gold-bright);
+      border-bottom-color: var(--gold-bright);
+    }
+
+    .nav-daraz-link {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #ff6b2b;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    /* Hero */
+    .hero-wrap { padding: 18px 0 10px; }
+    .hero-slide-box {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      min-height: 390px;
+      display: flex;
+      align-items: center;
+      background-size: cover;
+      background-position: center;
+      box-shadow: var(--shadow-md);
+    }
+
+    .hero-overlay {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      min-height: 390px;
+      padding: clamp(24px, 5vw, 52px);
+      background: linear-gradient(95deg, rgba(9, 14, 26, 0.88) 0%, rgba(15, 23, 42, 0.72) 55%, rgba(15, 23, 42, 0.32) 100%);
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-content { max-width: 600px; color: #ffffff; }
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--gold-bright);
+      color: var(--navy-deep);
+      font-weight: 700;
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 11px;
+      border-radius: 6px;
+      margin-bottom: 12px;
+    }
+
+    .hero-content h1 {
+      margin: 0 0 12px;
+      color: #ffffff;
+      font-size: clamp(2rem, 4vw, 3.1rem);
+      line-height: 1.12;
+      font-weight: 800;
+    }
+
+    .hero-content p { margin: 0 0 22px; color: #e2e8f0; font-size: 0.96rem; max-width: 48ch; }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+
+    .btn-gold {
+      background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      color: var(--navy-deep);
+      font-weight: 700;
+      font-size: 0.84rem;
+      padding: 11px 20px;
+      border-radius: 999px;
+      border: 0;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      transition: transform 0.22s var(--ease);
+    }
+
+    .btn-gold:hover { transform: translateY(-2px); }
+
+    .btn-light {
+      background: #ffffff;
+      color: var(--navy-deep);
+      font-weight: 700;
+      font-size: 0.84rem;
+      padding: 11px 18px;
+      border-radius: 999px;
+      border: 0;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      transition: transform 0.22s var(--ease);
+    }
+
+    .btn-light:hover { transform: translateY(-2px); }
+
+    .hero-dots {
+      position: absolute;
+      bottom: 15px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 3;
+      display: flex;
+      gap: 8px;
+    }
+
+    .hero-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      border: 0;
+      background: rgba(255, 255, 255, 0.45);
+      cursor: pointer;
+      padding: 0;
+    }
+
+    .hero-dot.active { width: 22px; border-radius: 999px; background: var(--gold-bright); }
+
+    /* Sections */
+    .sec-wrap { padding: 18px 0; }
+    .sec-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: clamp(18px, 3vw, 24px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .sec-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .sec-head h2 {
+      margin: 0 0 3px;
+      font-size: 1.4rem;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .sec-head p { margin: 0; color: var(--text-muted); font-size: 0.88rem; }
+
+    @keyframes flashPillColorShift {
+      0%, 100% {
+        background: linear-gradient(135deg, #fffbeb, #fef3c7);
+        border-color: var(--gold);
+        color: #92400e;
+      }
+      50% {
+        background: linear-gradient(135deg, #fff7ed, #ffedd5);
+        border-color: var(--daraz);
+        color: #9a3412;
+      }
+    }
+
+    .flash-action-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1.5px solid var(--gold);
+      background: #fffbeb;
+      color: #92400e;
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 8px 16px;
+      border-radius: 999px;
+      align-self: center;
+      transform: translateY(-2px);
+      animation: flashPillColorShift 3.2s ease-in-out infinite;
+    }
+
+    .rating-align-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1.5px solid var(--gold);
+      background: #fffbeb;
+      color: #92400e;
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 8px 15px;
+      border-radius: 999px;
+      align-self: center;
+      transform: translateY(-3px);
+    }
+
+    /* Category Filter Strip */
+    .cat-grid {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    @media (max-width: 1024px) { .cat-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .cat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+    .cat-tile {
+      background: #ffffff;
+      border: 1.5px solid #e2e8f0;
+      border-radius: 14px;
+      padding: 18px 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      cursor: pointer;
+      color: var(--text-main);
+      font-weight: 700;
+      font-size: 0.84rem;
+      transition: transform 0.22s var(--ease), border-color 0.22s var(--ease), background 0.22s var(--ease);
+    }
+
+    .cat-tile:hover { transform: translateY(-2px); border-color: #cbd5e1; }
+    .cat-tile.active {
+      background: #fffbeb;
+      border-color: var(--gold);
+      color: #92400e;
+    }
+
+    /* Countdown */
+    .countdown-bar {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .cd-group { display: inline-flex; align-items: center; gap: 8px; }
+    .cd-box {
+      background: var(--navy);
+      color: var(--gold-bright);
+      border-radius: 8px;
+      padding: 6px 10px;
+      min-width: 54px;
+      text-align: center;
+    }
+
+    .cd-box strong { display: block; font-size: 1rem; font-weight: 700; line-height: 1.15; }
+    .cd-box small { font-size: 0.62rem; font-weight: 700; letter-spacing: 0.06em; color: #e2e8f0; }
+
+    /* Departments & 4-Column Product Grid */
+    .dept-block + .dept-block { margin-top: 26px; }
+    .dept-heading {
+      margin: 0 0 14px;
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--navy);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding-left: 10px;
+      border-left: 4px solid var(--gold);
+    }
+
+    .products-4col {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    @media (max-width: 1024px) { .products-4col { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .products-4col { grid-template-columns: 1fr; } }
+
+    .prod-card {
+      background: #ffffff;
+      border: 1px solid #e6ecf5;
+      border-radius: 15px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+      transition: transform 0.28s var(--ease), box-shadow 0.28s var(--ease), border-color 0.28s var(--ease);
+    }
+
+    .prod-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 18px 36px rgba(15, 23, 42, 0.13);
+      border-color: var(--gold);
+    }
+
+    .prod-thumb {
+      position: relative;
+      height: 190px;
+      background: #f1f5f9;
+      overflow: hidden;
+    }
+
+    .prod-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.45s var(--ease);
+    }
+
+    .prod-card:hover .prod-thumb img { transform: scale(1.06); }
+
+    .badge-off {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: var(--danger);
+      color: #ffffff;
+      font-size: 0.7rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 999px;
+      z-index: 2;
+    }
+
+    .prod-body { padding: 15px; display: flex; flex-direction: column; gap: 7px; flex: 1; }
+    .prod-cat {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: #b45309;
+    }
+
+    .prod-title { font-size: 0.96rem; font-weight: 700; color: var(--text-main); margin: 0; }
+    .prod-stock { font-size: 0.75rem; font-weight: 600; color: #0f766e; }
+
+    .prod-price { display: flex; align-items: center; gap: 8px; margin-top: auto; }
+    .prod-price strong { font-size: 0.98rem; font-weight: 700; color: var(--navy); }
+    .prod-price del { font-size: 0.78rem; color: var(--text-muted); }
+
+    .prod-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+    .btn-wa-card {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      background: var(--wa-green);
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 0.78rem;
+      padding: 8px 10px;
+      border-radius: 8px;
+    }
+
+    .btn-daraz-card {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      background: var(--daraz);
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.78rem;
+      padding: 8px 10px;
+      border-radius: 8px;
+    }
+
+    .empty-state {
+      display: none;
+      text-align: center;
+      padding: 28px 16px;
+      border: 1px dashed var(--border);
+      border-radius: 12px;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    /* Reviews */
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      margin-bottom: 20px;
+    }
+
+    @media (max-width: 860px) { .reviews-grid { grid-template-columns: 1fr; } }
+
+    .review-card {
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 15px;
+      background: #f8fafc;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .review-author-row { display: flex; align-items: center; gap: 12px; }
+    .review-avatar-circle {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--gold);
+      flex-shrink: 0;
+    }
+
+    .stars-text { color: #d97706; font-weight: 700; font-size: 0.88rem; }
+    .rating-form-box { background: #f8fafc; border: 1px solid var(--border); border-radius: 13px; padding: 15px; }
+    .form-grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; margin-bottom: 10px; }
+    .form-control {
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: #ffffff;
+      font-size: 0.88rem;
+      color: var(--text-main);
+    }
+
+    /* FAQ */
+    .faq-list { display: flex; flex-direction: column; gap: 10px; }
+    .faq-item { border: 1px solid var(--border); border-radius: 11px; background: #ffffff; overflow: hidden; }
+    .faq-btn {
+      width: 100%;
+      border: 0;
+      background: transparent;
+      padding: 13px 16px;
+      text-align: left;
+      font-weight: 600;
+      font-size: 0.92rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+    }
+
+    .faq-body { display: none; padding: 0 16px 13px; font-size: 0.86rem; color: var(--text-muted); }
+    .faq-item.open .faq-body { display: block; }
+
+    /* Contact Section WhatsApp Button */
+    .btn-contact-wa {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #25d366;
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.86rem;
+      padding: 10px 18px;
+      border-radius: 9px;
+    }
+
+    /* Standalone Full-Screen Product Detail View */
+    #productDetailView {
+      display: none;
+      min-height: 100vh;
+      background: var(--bg-page);
+      padding: 24px 0 40px;
+    }
+
+    body.detail-mode #productDetailView { display: block; }
+
+    .detail-top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .btn-close-detail {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--navy);
+      color: #ffffff;
+      border: 0;
+      border-radius: 999px;
+      padding: 9px 16px;
+      font-weight: 700;
+      font-size: 0.82rem;
+      cursor: pointer;
+    }
+
+    .detail-full-card {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: clamp(20px, 4vw, 34px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .detail-layout {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 28px;
+      align-items: center;
+    }
+
+    .detail-img-wrap {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #f1f5f9;
+      max-height: 460px;
+    }
+
+    .detail-img-wrap img {
+      width: 100%;
+      height: 100%;
+      max-height: 460px;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Footer */
+    .main-footer {
+      background: var(--navy-deep);
+      color: #cbd5e1;
+      padding: 46px 0 24px;
+      margin-top: 16px;
+    }
+
+    .footer-top-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1fr;
+      gap: 32px;
+      padding-bottom: 34px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    @media (max-width: 900px) {
+      .footer-top-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 560px) {
+      .footer-top-grid { grid-template-columns: 1fr; }
+    }
+
+    .footer-brand-lockup {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    .footer-circle-badge {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 25%, #262626, #0d0d0d 75%);
+      border: 1px solid rgba(250, 204, 21, 0.25);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold-bright);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+    }
+
+    .footer-circle-badge .badge-monogram {
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      line-height: 1;
+    }
+
+    .footer-circle-badge .badge-sub {
+      font-size: 0.38rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-top: 2px;
+      color: #fde047;
+    }
+
+    .footer-wordmark-main {
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 1.18rem;
+      letter-spacing: 0.14em;
+      line-height: 1.1;
+      display: block;
+      margin-top: 4px;
+    }
+
+    .footer-wordmark-sub {
+      color: var(--gold-bright);
+      font-weight: 600;
+      font-size: 0.56rem;
+      letter-spacing: 0.34em;
+      text-transform: uppercase;
+      display: block;
+      margin-top: 3px;
+    }
+
+    .footer-col-title {
+      margin: 0 0 14px;
+      color: #ffffff;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .footer-col-list a {
+      display: block;
+      font-size: 0.86rem;
+      color: #94a3b8;
+      margin-bottom: 10px;
+      font-weight: 500;
+      transition: color 0.2s var(--ease);
+    }
+
+    .footer-col-list a:hover { color: #ffffff; }
+
+    .footer-bottom-row {
+      padding-top: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.76rem;
+      color: #64748b;
+    }
+
+    /* Floating Dock */
+    .floating-dock {
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 950;
+      display: flex;
+      align-items: flex-end;
+      gap: 12px;
+    }
+
+    .dock-stack { display: flex; flex-direction: column; align-items: center; gap: 11px; }
+    .dock-circle {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      border: 0;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 1px;
+      color: #ffffff;
+      transition: transform 0.25s var(--ease);
+    }
+
+    .dock-circle:hover { transform: translateY(-4px) scale(1.08); }
+    .dock-wa-btn { background: #25d366; color: #ffffff; }
+    .dock-daraz-btn { background: #f85606; color: #ffffff; font-size: 0.66rem; font-weight: 800; }
+    .dock-ai-btn { background: linear-gradient(135deg, #2563eb, #06b6d4); color: #ffffff; font-size: 0.68rem; font-weight: 800; }
+
+    .ai-drawer {
+      width: min(360px, calc(100vw - 88px));
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+      display: none;
+      flex-direction: column;
+    }
+
+    .ai-drawer.open { display: flex; }
+    .ai-drawer-head {
+      background: var(--navy);
+      color: #ffffff;
+      padding: 12px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-weight: 700;
+      font-size: 0.88rem;
+    }
+
+    .ai-drawer-body {
+      padding: 12px;
+      max-height: 270px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      background: #f8fafc;
+      font-size: 0.84rem;
+    }
+
+    .msg-bot {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 9px 11px;
+      white-space: pre-line;
+    }
+
+    .msg-user {
+      align-self: flex-end;
+      background: var(--navy);
+      color: #ffffff;
+      border-radius: 10px;
+      padding: 8px 11px;
+      max-width: 85%;
+    }
+
+    .ai-drawer-form { display: flex; border-top: 1px solid var(--border); background: #ffffff; }
+    .ai-drawer-form input { flex: 1; border: 0; padding: 10px 12px; outline: none; font-size: 0.84rem; }
+    .ai-drawer-form button { border: 0; background: var(--gold); color: var(--navy-deep); font-weight: 700; padding: 0 14px; cursor: pointer; }
+  </style>
+</head>
+<body id="top">
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-quick-links">
+        <a href="contact.html" data-page-key="contact"><i data-lucide="phone" style="width:12px;height:12px;display:inline;vertical-align:-1px;"></i> Contact</a> |
+        <a href="services.html" data-page-key="services"><i data-lucide="sparkles" style="width:12px;height:12px;display:inline;vertical-align:-1px;"></i> Services</a> |
+        <a href="testimonials.html" data-page-key="testimonials"><i data-lucide="star" style="width:12px;height:12px;display:inline;vertical-align:-1px;"></i> Testimonials</a> |
+        <a href="https://s.daraz.pk/s.28nfg" target="_blank" rel="noopener noreferrer" class="daraz-orange-link"><i data-lucide="shopping-bag" style="width:12px;height:12px;"></i> Daraz</a>
+      </div>
+
+      <div class="top-right-delivery">
+        <div class="shipping-note">
+          <i data-lucide="truck" style="width:14px;height:14px;"></i>
+          <span>Nationwide Delivery Across Pakistan</span>
+        </div>
+        <a href="https://wa.me/923123774418?text=Hello%21%20I%20want%20to%20order%20from%20ZAYNIII%20COLLECTION." target="_blank" rel="noopener noreferrer" class="top-pakistan-phone">
+          <i data-lucide="phone" style="width:13px;height:13px;"></i>
+          <span>+92 312 3774418</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="main-header">
+    <div class="container header-inner">
+      <a href="index.html" data-page-key="home" class="brand-link" id="homeBrandLink">
+        <div class="brand-mark">ZC</div>
+        <div class="brand-text">
+          <strong>ZAYNIII</strong>
+          <span>COLLECTION</span>
+        </div>
+      </a>
+
+      <form class="search-box" id="searchForm" role="search">
+        <input type="search" id="searchInput" placeholder="Search watches, clocks, women, kids, footwear..." aria-label="Search products">
+        <button type="submit" class="search-submit" aria-label="Search">
+          <i data-lucide="search" style="width:15px;height:15px;"></i>
+        </button>
+      </form>
+
+      <div class="header-actions">
+        <a href="https://wa.me/923123774418?text=Hello%21%20I%20want%20to%20order%20from%20ZAYNIII%20COLLECTION." target="_blank" rel="noopener noreferrer" class="btn-wa">
+          <i data-lucide="message-circle" style="width:15px;height:15px;"></i>
+          <span class="btn-label">WhatsApp</span>
+        </a>
+        <a href="https://s.daraz.pk/s.28nfg" target="_blank" rel="noopener noreferrer" class="btn-daraz">
+          <i data-lucide="shopping-bag" style="width:15px;height:15px;"></i>
+          <span class="btn-label">Daraz</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation Strip -->
+  <nav class="nav-strip" aria-label="Primary Navigation">
+    <div class="container nav-strip-inner">
+      <div class="nav-links" id="siteNavLinks">
+        <a class="active" href="index.html" data-page-key="home">Home</a>
+        <a href="about.html" data-page-key="about">About</a>
+        <a href="portfolio.html" data-page-key="portfolio">Portfolio</a>
+        <a href="process.html" data-page-key="process">Process</a>
+        <a href="services.html" data-page-key="services">Services</a>
+        <a href="testimonials.html" data-page-key="testimonials">Testimonials</a>
+        <a href="why-us.html" data-page-key="why-us">Why Us</a>
+        <a href="faq.html" data-page-key="faq">FAQ</a>
+        <a href="contact.html" data-page-key="contact">Contact</a>
+      </div>
+      <a href="https://s.daraz.pk/s.28nfg" target="_blank" rel="noopener noreferrer" class="nav-daraz-link">
+        <span>Daraz Link</span>
+        <i data-lucide="arrow-up-right" style="width:14px;height:14px;"></i>
+      </a>
+    </div>
+  </nav>
+
+  <!-- Standalone Full-Screen Product Detail View -->
+  <section id="productDetailView">
+    <div class="container">
+      <div class="detail-top-bar">
+        <button type="button" class="btn-close-detail" id="backToStoreBtn">
+          <i data-lucide="arrow-left" style="width:15px;height:15px;"></i>
+          <span>Back</span>
+        </button>
+        <button type="button" class="btn-close-detail" id="closeDetailCrossBtn" aria-label="Close product details">
+          <span>✕ Close</span>
+        </button>
+      </div>
+      <div class="detail-full-card">
+        <div class="detail-layout" id="detailContent"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Storefront -->
+  <main id="storefrontMain">
+    <!-- Hero Banner Slider -->
+    <section class="hero-wrap">
+      <div class="container">
+        <div class="hero-slide-box" id="heroBox" style="background-image:url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1400&q=80');">
+          <div class="hero-overlay">
+            <div class="hero-content">
+              <span class="hero-eyebrow" id="heroTag">WARDROBE &amp; BOOTS</span>
+              <h1 id="heroTitle">Styles For Women<br>And Kids.</h1>
+              <p id="heroDesc">Discover printed suits, lawn wear, kids clothing, boots, and daily accessories.</p>
+              <div class="hero-actions">
+                <a href="#catalog-departments" class="btn-gold">
+                  <span>Browse Products</span>
+                  <i data-lucide="arrow-right" style="width:15px;height:15px;"></i>
+                </a>
+                <a href="about.html" data-page-key="about" class="btn-light">
+                  <span>About Us</span>
+                  <i data-lucide="info" style="width:15px;height:15px;"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-dots" aria-label="Slides">
+            <button type="button" class="hero-dot active" data-slide="0" aria-label="Slide 1"></button>
+            <button type="button" class="hero-dot" data-slide="1" aria-label="Slide 2"></button>
+            <button type="button" class="hero-dot" data-slide="2" aria-label="Slide 3"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Filter Strip -->
+    <section class="sec-wrap" id="home-categories">
+      <div class="container">
+        <div class="sec-card">
+          <div class="cat-grid" id="catTiles">
+            <button type="button" class="cat-tile active" data-cat="all">
+              <i data-lucide="layout-grid" style="width:20px;height:20px;"></i>
+              <span>All Categories</span>
+            </button>
+            <button type="button" class="cat-tile" data-cat="Watches & Clocks">
+              <i data-lucide="watch" style="width:20px;height:20px;"></i>
+              <span>Watches &amp; Clocks</span>
+            </button>
+            <button type="button" class="cat-tile" data-cat="Women">
+              <i data-lucide="sparkles" style="width:20px;height:20px;"></i>
+              <span>Women</span>
+            </button>
+            <button type="button" class="cat-tile" data-cat="Kids & Footwear">
+              <i data-lucide="footprints" style="width:20px;height:20px;"></i>
+              <span>Kids &amp; Footwear</span>
+            </button>
+            <button type="button" class="cat-tile" data-cat="Accessories">
+              <i data-lucide="shopping-bag" style="width:20px;height:20px;"></i>
+              <span>Accessories</span>
+            </button>
+            <button type="button" class="cat-tile" data-cat="Home Essentials">
+              <i data-lucide="home" style="width:20px;height:20px;"></i>
+              <span>Home Essentials</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flash Deals -->
+    <section class="sec-wrap" id="flash-deals">
+      <div class="container">
+        <div class="sec-card">
+          <div class="sec-head">
+            <div>
+              <h2><i data-lucide="zap" style="width:22px;height:22px;color:#d97706;"></i> Flash Deals</h2>
+              <p>Featured discounts across watches, clothing, footwear, and accessories.</p>
+            </div>
+            <a href="https://s.daraz.pk/s.28nfg" target="_blank" rel="noopener noreferrer" class="flash-action-pill">
+              <span>Shop on Daraz</span>
+              <i data-lucide="chevron-right" style="width:14px;height:14px;"></i>
+            </a>
+          </div>
+
+          <div class="countdown-bar">
+            <span>Offer Ends In:</span>
+            <div class="cd-group">
+              <div class="cd-box"><strong id="cdH">04</strong><small>HRS</small></div>
+              <div class="cd-box"><strong id="cdM">25</strong><small>MIN</small></div>
+              <div class="cd-box"><strong id="cdS">18</strong><small>SEC</small></div>
+            </div>
+          </div>
+
+          <div class="products-4col" id="flashGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Departments -->
+    <section class="sec-wrap" id="catalog-departments">
+      <div class="container">
+        <div class="sec-card">
+          <div class="sec-head">
+            <div>
+              <h2><i data-lucide="layers" style="width:22px;height:22px;color:var(--navy);"></i> Product Departments</h2>
+              <p>Tap any card for full details or order directly via WhatsApp or Daraz.</p>
+            </div>
+          </div>
+
+          <div class="empty-state" id="noProductsMsg">
+            No matching products found. Try another category or search term.
+          </div>
+
+          <div class="dept-block" data-dept="Watches & Clocks">
+            <h3 class="dept-heading"><i data-lucide="clock" style="width:18px;height:18px;color:#b45309;"></i> Watches &amp; Clocks</h3>
+            <div class="products-4col" id="grid-Watches & Clocks"></div>
+          </div>
+
+          <div class="dept-block" data-dept="Women">
+            <h3 class="dept-heading"><i data-lucide="shirt" style="width:18px;height:18px;color:#b45309;"></i> Women</h3>
+            <div class="products-4col" id="grid-Women"></div>
+          </div>
+
+          <div class="dept-block" data-dept="Kids & Footwear">
+            <h3 class="dept-heading"><i data-lucide="footprints" style="width:18px;height:18px;color:#b45309;"></i> Kids &amp; Footwear</h3>
+            <div class="products-4col" id="grid-Kids & Footwear"></div>
+          </div>
+
+          <div class="dept-block" data-dept="Accessories">
+            <h3 class="dept-heading"><i data-lucide="gem" style="width:18px;height:18px;color:#b45309;"></i> Accessories</h3>
+            <div class="products-4col" id="grid-Accessories"></div>
+          </div>
+
+          <div class="dept-block" data-dept="Home Essentials">
+            <h3 class="dept-heading"><i data-lucide="home" style="width:18px;height:18px;color:#b45309;"></i> Home Essentials</h3>
+            <div class="products-4col" id="grid-Home Essentials"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials & Ratings -->
+    <section class="sec-wrap" id="testimonials">
+      <div class="container">
+        <div class="sec-card">
+          <div class="sec-head">
+            <div>
+              <h2><i data-lucide="star" style="width:22px;height:22px;color:#d97706;"></i> Testimonials &amp; Ratings</h2>
+              <p>Customer feedback with circular profile photos.</p>
+            </div>
+            <span class="rating-align-pill" id="avgRatingBadge">Average: 4.9 / 5</span>
+          </div>
+
+          <div class="reviews-grid" id="reviewsGrid">
+            <article class="review-card">
+              <div class="review-author-row">
+                <img class="review-avatar-circle" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=256&q=80" alt="Sana Tariq" onerror="this.style.display='none';">
+                <div>
+                  <strong style="font-size:0.9rem;display:block;">Sana Tariq</strong>
+                  <span class="stars-text">★★★★★ (5.0) · Lahore</span>
+                </div>
+              </div>
+              <p style="margin:0;font-size:0.86rem;color:var(--text-muted);">“Clean packaging and great quality on the watch and women's outfit.”</p>
+            </article>
+
+            <article class="review-card">
+              <div class="review-author-row">
+                <img class="review-avatar-circle" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=256&q=80" alt="Usman Farooq" onerror="this.style.display='none';">
+                <div>
+                  <strong style="font-size:0.9rem;display:block;">Usman Farooq</strong>
+                  <span class="stars-text">★★★★★ (5.0) · Islamabad</span>
+                </div>
+              </div>
+              <p style="margin:0;font-size:0.86rem;color:var(--text-muted);">“Ordered kids' boots and a wall clock—both arrived in great condition.”</p>
+            </article>
+
+            <article class="review-card">
+              <div class="review-author-row">
+                <img class="review-avatar-circle" src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=256&q=80" alt="Zoya Mahmood" onerror="this.style.display='none';">
+                <div>
+                  <strong style="font-size:0.9rem;display:block;">Zoya Mahmood</strong>
+                  <span class="stars-text">★★★★☆ (4.8) · Bahawalnagar</span>
+                </div>
+              </div>
+              <p style="margin:0;font-size:0.86rem;color:var(--text-muted);">“Helpful WhatsApp response and neat accessories for daily use.”</p>
+            </article>
+          </div>
+
+          <form class="rating-form-box" id="ratingForm">
+            <strong style="display:block;margin-bottom:10px;font-size:0.92rem;">Submit Your Rating</strong>
+            <div class="form-grid-2">
+              <input type="text" class="form-control" id="revName" placeholder="Your name" required>
+              <select class="form-control" id="revStars" aria-label="Star rating">
+                <option value="5">★★★★★ — 5 Stars</option>
+                <option value="4">★★★★☆ — 4 Stars</option>
+                <option value="3">★★★☆☆ — 3 Stars</option>
+              </select>
+            </div>
+            <textarea class="form-control" id="revText" rows="2" placeholder="Write your review..." required style="margin-bottom:10px;"></textarea>
+            <button type="submit" class="btn-gold">Post Rating</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="sec-wrap" id="faq">
+      <div class="container">
+        <div class="sec-card">
+          <div class="sec-head">
+            <div>
+              <h2><i data-lucide="help-circle" style="width:22px;height:22px;color:var(--navy);"></i> Frequently Asked Questions</h2>
+              <p>Answers to common questions about products, stock, and delivery.</p>
+            </div>
+          </div>
+
+          <div class="faq-list">
+            <div class="faq-item open">
+              <button type="button" class="faq-btn">
+                <span>Where can orders be delivered?</span>
+                <i data-lucide="chevron-down" style="width:16px;height:16px;"></i>
+              </button>
+              <div class="faq-body">
+                We offer online ordering with delivery across Pakistan wherever you want your order delivered.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-btn">
+                <span>What products and stock info can I ask the AI?</span>
+                <i data-lucide="chevron-down" style="width:16px;height:16px;"></i>
+              </button>
+              <div class="faq-body">
+                You can greet the AI, chat naturally, and ask about any product's contents, price, stock quantity, or Pakistan delivery.
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-btn">
+                <span>What happens when I tap a product card?</span>
+                <i data-lucide="chevron-down" style="width:16px;height:16px;"></i>
+              </button>
+              <div class="faq-body">
+                It opens a full-screen product detail view with item details, stock availability, price, WhatsApp order button, and Daraz store link.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="sec-wrap" id="contact">
+      <div class="container">
+        <div class="sec-card">
+          <div class="sec-head">
+            <div>
+              <h2><i data-lucide="headphones" style="width:22px;height:22px;color:var(--navy);"></i> Contact</h2>
+              <p>Reach us directly on WhatsApp or learn more on our <a href="about.html" data-page-key="about" style="font-weight:700;text-decoration:underline;">About page</a>.</p>
+            </div>
+          </div>
+          <div>
+            <a href="https://wa.me/923123774418?text=Hello%21%20I%20want%20to%20order%20from%20ZAYNIII%20COLLECTION." target="_blank" rel="noopener noreferrer" class="btn-contact-wa">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.6 5.96L0 24l6.3-1.65a11.88 11.88 0 0 0 5.76 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.48-8.42zM12.07 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.23-.37a9.84 9.84 0 0 1-1.51-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.89-9.91 9.89zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.11 3.22 5.11 4.52.71.31 1.27.49 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+              </svg>
+              <span>WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div>
+          <div class="footer-brand-lockup">
+            <div class="footer-circle-badge" aria-hidden="true">
+              <span class="badge-monogram">ZC</span>
+              <span class="badge-sub">COLLECTION</span>
+            </div>
+            <div>
+              <span class="footer-wordmark-main">ZAYNIII</span>
+              <span class="footer-wordmark-sub">COLLECTION</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-col-list">
+          <h4 class="footer-col-title">EXPLORE</h4>
+          <a href="index.html" data-page-key="home">Home</a>
+          <a href="about.html" data-page-key="about">About</a>
+          <a href="services.html" data-page-key="services">Services</a>
+          <a href="portfolio.html" data-page-key="portfolio">Collection</a>
+        </div>
+
+        <div class="footer-col-list">
+          <h4 class="footer-col-title">INFORMATION</h4>
+          <a href="why-us.html" data-page-key="why-us">Why Us</a>
+          <a href="faq.html" data-page-key="faq">FAQ</a>
+        </div>
+
+        <div class="footer-col-list">
+          <h4 class="footer-col-title">CONTACT</h4>
+          <a href="https://wa.me/923123774418?text=Hello%21%20I%20want%20to%20order%20from%20ZAYNIII%20COLLECTION." target="_blank" rel="noopener noreferrer">+92 312 3774418</a>
+          <a href="https://wa.me/923123774418?text=Hello%21%20I%20want%20to%20order%20from%20ZAYNIII%20COLLECTION." target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom-row">
+        <span>© 2026 ZAYNIII COLLECTION</span>
+        <span>Premium lifestyle, thoughtfully crafted.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Dock: AI + DARAZ + WhatsApp -->
+  <div class="floating-dock">
+    <div class="ai-drawer" id="aiDrawer" role="dialog" aria-label="ZAYNIII AI Assistant">
+      <div class="ai-drawer-head">
+        <span>ZAYNIII COLLECTION AI</span>
+        <button type="button" id="aiCloseBtn" style="border:0;background:transparent;color:#fff;font-size:1rem;cursor:pointer;" aria-label="Close AI drawer">✕</button>
+      </div>
+      <div class="ai-drawer-body" id="aiBody">
+        <div class="msg-bot">Assalam-o-Alaikum! Main bilkul theek hoon, aap kaise hain? Aap mujh se kisi bhi product ki detail, rate, stock, about page, ya Pakistan delivery ke baray mein pooch sakte hain.</div>
+      </div>
+      <form class="ai-drawer-form" id="aiForm">
+        <input type="text" id="aiInput" placeholder="Ask greeting, product, rate, stock, delivery..." required>
+        <button type="submit">Send</button>
+      </form>
+    </div>
+
+    <div class="dock-stack">
+      <button type="button" class="dock-circle dock-ai-btn" id="aiToggleBtn" aria-label="Open ZAYNIII AI Assistant">
+        <i data-lucide="sparkles" style="width:17px;height:17px;"></i>
+        <span>AI</span>
+      </button>
+      <a href="https://s.daraz.pk/s.28nfg" target="_blank" rel="noopener noreferrer" class="dock-circle dock-daraz-btn" aria-label="Open Daraz Store">
+        <i data-lucide="shopping-bag" style="width:16px;height:16px;"></i>
+        <span>DARAZ</span>
+      </a>
+      <a href="https://wa.me/923123774418?text=Hello%21%20I%20want%20to%20order%20from%20ZAYNIII%20COLLECTION." target="_blank" rel="noopener noreferrer" class="dock-circle dock-wa-btn" aria-label="Open WhatsApp">
+        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+          <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.6 5.96L0 24l6.3-1.65a11.88 11.88 0 0 0 5.76 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.48-8.42zM12.07 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.23-.37a9.84 9.84 0 0 1-1.51-5.24c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.9 7c0 5.45-4.44 9.89-9.91 9.89zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.05 1.02-1.05 2.5s1.07 2.9 1.22 3.1c.15.2 2.11 3.22 5.11 4.52.71.31 1.27.49 1.71.63.72.23 1.37.2 1.89.12.58-.09 1.76-.72 2.01-1.41.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      const DARAZ_URL = 'https://s.daraz.pk/s.28nfg';
+      const WA_NUMBER = '923123774418';
+      const FALLBACK_IMG = 'https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80';
+
+      // Central page registry: jab naye pages banayen to yahan add karte jayen
+      const SITE_PAGES = {
+        home: 'index.html',
+        about: 'about.html',
+        portfolio: 'portfolio.html',
+        process: 'process.html',
+        services: 'services.html',
+        testimonials: 'testimonials.html',
+        'why-us': 'why-us.html',
+        faq: 'faq.html',
+        contact: 'contact.html'
+      };
+
+      document.querySelectorAll('[data-page-key]').forEach(link => {
+        const key = link.getAttribute('data-page-key');
+        if (key && SITE_PAGES[key]) {
+          link.setAttribute('href', SITE_PAGES[key]);
+        }
+      });
+
+      const PRODUCTS = [
+        { id: 'wc-1', dept: 'Watches & Clocks', name: 'Classic Analog Wrist Watch', price: 2450, old: 3200, stock: 14, off: '-23%', flash: true, desc: 'Clean dial wristwatch with comfortable strap for daily wear.', img: 'https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=900&q=80' },
+        { id: 'wc-2', dept: 'Watches & Clocks', name: 'Modern Wall Clock', price: 1890, old: 2450, stock: 9, off: '-23%', flash: false, desc: 'Minimal wall clock designed for living rooms, bedrooms, and study spaces.', img: 'https://images.unsplash.com/photo-1563861826223-efb05901db17?auto=format&fit=crop&w=900&q=80' },
+        { id: 'wc-3', dept: 'Watches & Clocks', name: 'Leather Strap Watch', price: 2290, old: 2950, stock: 11, off: '-22%', flash: false, desc: 'Everyday timepiece paired with a soft stitched strap.', img: 'https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?auto=format&fit=crop&w=900&q=80' },
+        { id: 'wc-4', dept: 'Watches & Clocks', name: 'Desk & Table Clock', price: 1450, old: 1850, stock: 16, off: '-22%', flash: false, desc: 'Compact tabletop clock for desks, shelves, and bedside tables.', img: 'https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?auto=format&fit=crop&w=900&q=80' },
+
+        { id: 'w-1', dept: 'Women', name: 'Printed Cotton Suit', price: 2490, old: 3800, stock: 12, off: '-34%', flash: true, desc: 'Breathable women suit set with neat print and comfortable fit.', img: 'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=900&q=80' },
+        { id: 'w-2', dept: 'Women', name: 'Embroidered Lawn Dress', price: 2790, old: 3690, stock: 8, off: '-24%', flash: false, desc: 'Light lawn outfit with subtle embroidery for daytime or gatherings.', img: 'https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=900&q=80' },
+        { id: 'w-3', dept: 'Women', name: 'Everyday Tunic Top', price: 1650, old: 2150, stock: 15, off: '-23%', flash: false, desc: 'Easy-wear tunic crafted for casual daily comfort.', img: 'https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=900&q=80' },
+        { id: 'w-4', dept: 'Women', name: 'Soft Draped Shawl', price: 1550, old: 2050, stock: 10, off: '-24%', flash: false, desc: 'Lightweight shawl that pairs effortlessly with casual or formal wear.', img: 'https://images.unsplash.com/photo-1555529771-835f59fc5efe?auto=format&fit=crop&w=900&q=80' },
+
+        { id: 'kf-1', dept: 'Kids & Footwear', name: 'Kids Lace-Up Boots', price: 1990, old: 2650, stock: 13, off: '-25%', flash: true, desc: 'Sturdy kids boots with supportive sole for daily outings.', img: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80' },
+        { id: 'kf-2', dept: 'Kids & Footwear', name: 'Kids Cotton Co-ord Set', price: 1490, old: 1890, stock: 18, off: '-21%', flash: false, desc: 'Soft kids clothing set made for all-day movement and play.', img: 'https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=900&q=80' },
+        { id: 'kf-3', dept: 'Kids & Footwear', name: 'Kids Casual Sneakers', price: 1750, old: 2250, stock: 7, off: '-22%', flash: false, desc: 'Lightweight shoes for school, park visits, and everyday wear.', img: 'https://images.unsplash.com/photo-1507464016510-5736b8952137?auto=format&fit=crop&w=900&q=80' },
+        { id: 'kf-4', dept: 'Kids & Footwear', name: 'Kids Pullover Hoodie', price: 1590, old: 2050, stock: 11, off: '-22%', flash: false, desc: 'Cozy pullover for cooler mornings and evenings.', img: 'https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8?auto=format&fit=crop&w=900&q=80' },
+
+        { id: 'ac-1', dept: 'Accessories', name: 'Structured Tote Bag', price: 1850, old: 2490, stock: 9, off: '-26%', flash: true, desc: 'Spacious tote bag for work, errands, and daily essentials.', img: 'https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80' },
+        { id: 'ac-2', dept: 'Accessories', name: 'Classic Waist Belt', price: 990, old: 1350, stock: 20, off: '-27%', flash: false, desc: 'Versatile belt with clean buckle finish.', img: 'https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80' },
+        { id: 'ac-3', dept: 'Accessories', name: 'Compact Card Wallet', price: 1150, old: 1500, stock: 14, off: '-23%', flash: false, desc: 'Slim everyday wallet for cards and cash.', img: 'https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80' },
+        { id: 'ac-4', dept: 'Accessories', name: 'Crossbody Sling Pouch', price: 1390, old: 1800, stock: 12, off: '-23%', flash: false, desc: 'Hands-free sling bag for quick trips.', img: 'https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80' },
+
+        { id: 'he-1', dept: 'Home Essentials', name: 'Ceramic Vase Set', price: 1650, old: 2150, stock: 6, off: '-23%', flash: false, desc: 'Decorative ceramic pieces for tables, consoles, and shelves.', img: 'https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=900&q=80' },
+        { id: 'he-2', dept: 'Home Essentials', name: 'Woven Storage Basket', price: 1350, old: 1790, stock: 15, off: '-25%', flash: false, desc: 'Neat storage basket for organizing home items.', img: 'https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=900&q=80' },
+        { id: 'he-3', dept: 'Home Essentials', name: 'Throw Cushion Cover Pair', price: 1290, old: 1690, stock: 17, off: '-24%', flash: false, desc: 'Soft cushion covers to refresh sofas and beds.', img: 'https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=900&q=80' },
+        { id: 'he-4', dept: 'Home Essentials', name: 'Tabletop Organizer Tray', price: 1190, old: 1550, stock: 10, off: '-23%', flash: false, desc: 'Practical tray for keeping small household items tidy.', img: 'https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=900&q=80' }
+      ];
+
+      const waUrlForItem = (item) => {
+        const msg = `Hello! I want to order: ${item.name} (${item.dept}) - PKR ${item.price.toLocaleString()}`;
+        return `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`;
+      };
+
+      const renderCard = (item) => `
+        <article class="prod-card js-open-product" data-id="${item.id}" data-dept="${item.dept}" data-name="${item.name.toLowerCase()}">
+          <div class="prod-thumb">
+            <span class="badge-off">${item.off}</span>
+            <img src="${item.img}" alt="${item.name}" loading="lazy" onerror="this.onerror=null;this.src='${FALLBACK_IMG}';">
+          </div>
+          <div class="prod-body">
+            <span class="prod-cat">${item.dept}</span>
+            <h4 class="prod-title">${item.name}</h4>
+            <span class="prod-stock">In Stock: ${item.stock} units</span>
+            <div class="prod-price">
+              <strong>PKR ${item.price.toLocaleString()}</strong>
+              <del>PKR ${item.old.toLocaleString()}</del>
+            </div>
+            <div class="prod-actions">
+              <a href="${waUrlForItem(item)}" target="_blank" rel="noopener noreferrer" class="btn-wa-card js-stop-card">WhatsApp</a>
+              <a href="${DARAZ_URL}" target="_blank" rel="noopener noreferrer" class="btn-daraz-card js-stop-card">Daraz</a>
+            </div>
+          </div>
+        </article>
+      `;
+
+      const flashGrid = document.getElementById('flashGrid');
+      if (flashGrid) flashGrid.innerHTML = PRODUCTS.filter(p => p.flash).map(renderCard).join('');
+
+      ['Watches & Clocks', 'Women', 'Kids & Footwear', 'Accessories', 'Home Essentials'].forEach(dept => {
+        const target = document.getElementById(`grid-${dept}`);
+        if (target) target.innerHTML = PRODUCTS.filter(p => p.dept === dept).map(renderCard).join('');
+      });
+
+      const detailContent = document.getElementById('detailContent');
+      const backToStoreBtn = document.getElementById('backToStoreBtn');
+      const closeDetailCrossBtn = document.getElementById('closeDetailCrossBtn');
+
+      const showStorefront = () => {
+        document.body.classList.remove('detail-mode');
+        if (window.location.hash.startsWith('#product/')) {
+          history.replaceState('', document.title, window.location.pathname + window.location.search);
+        }
+      };
+
+      const openProductPage = (id) => {
+        const item = PRODUCTS.find(p => p.id === id);
+        if (!item || !detailContent) return;
+        detailContent.innerHTML = `
+          <div class="detail-img-wrap">
+            <img src="${item.img}" alt="${item.name}" onerror="this.onerror=null;this.src='${FALLBACK_IMG}';">
+          </div>
+          <div>
+            <span class="prod-cat">${item.dept}</span>
+            <h1 style="margin:6px 0 8px;font-size:1.95rem;">${item.name}</h1>
+            <div class="prod-stock" style="margin-bottom:12px;font-size:0.86rem;">Available Stock: ${item.stock} units</div>
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;flex-wrap:wrap;">
+              <strong style="font-size:1.4rem;color:var(--navy);">PKR ${item.price.toLocaleString()}</strong>
+              <del style="color:var(--text-muted);">PKR ${item.old.toLocaleString()}</del>
+              <span class="rating-align-pill">${item.off}</span>
+            </div>
+            <p style="color:var(--text-muted);margin:0 0 24px;font-size:0.96rem;">${item.desc}</p>
+            <div style="display:flex;gap:12px;flex-wrap:wrap;">
+              <a href="${waUrlForItem(item)}" target="_blank" rel="noopener noreferrer" class="btn-wa" style="padding:12px 20px;font-size:0.88rem;">
+                <i data-lucide="message-circle" style="width:16px;height:16px;"></i>
+                <span>Order on WhatsApp</span>
+              </a>
+              <a href="${DARAZ_URL}" target="_blank" rel="noopener noreferrer" class="btn-daraz" style="padding:12px 20px;font-size:0.88rem;">
+                <i data-lucide="shopping-bag" style="width:16px;height:16px;"></i>
+                <span>Buy on Daraz</span>
+              </a>
+            </div>
+          </div>
+        `;
+        document.body.classList.add('detail-mode');
+        if (window.lucide) window.lucide.createIcons();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      };
+
+      document.addEventListener('click', (e) => {
+        if (e.target.closest('.js-stop-card')) return;
+        const card = e.target.closest('.js-open-product');
+        if (card) {
+          const pid = card.dataset.id;
+          if (pid) {
+            window.location.hash = `product/${pid}`;
+            openProductPage(pid);
+          }
+        }
+      });
+
+      backToStoreBtn?.addEventListener('click', showStorefront);
+      closeDetailCrossBtn?.addEventListener('click', showStorefront);
+
+      window.addEventListener('hashchange', () => {
+        const match = window.location.hash.match(/^#product\/(.+)$/);
+        if (match) openProductPage(match[1]);
+        else showStorefront();
+      });
+
+      const initialMatch = window.location.hash.match(/^#product\/(.+)$/);
+      if (initialMatch) openProductPage(initialMatch[1]);
+
+      const SLIDES = [
+        { tag: 'WARDROBE & BOOTS', title: 'Styles For Women<br>And Kids.', desc: 'Discover printed suits, lawn wear, kids clothing, boots, and daily accessories.', bg: 'https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1400&q=80' },
+        { tag: 'WATCHES & CLOCKS', title: 'Timepieces For<br>Everyday Spaces.', desc: 'Explore wristwatches, leather strap watches, wall clocks, and table clocks.', bg: 'https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=1400&q=80' },
+        { tag: 'ACCESSORIES & HOME', title: 'Practical Pieces<br>For Daily Living.', desc: 'Shop totes, belts, wallets, home decor, and order across Pakistan.', bg: 'https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=1400&q=80' }
+      ];
+
+      let currentSlide = 0;
+      const heroBox = document.getElementById('heroBox');
+      const heroTag = document.getElementById('heroTag');
+      const heroTitle = document.getElementById('heroTitle');
+      const heroDesc = document.getElementById('heroDesc');
+      const heroDots = document.querySelectorAll('.hero-dot');
+
+      const goSlide = (idx) => {
+        currentSlide = ((idx % SLIDES.length) + SLIDES.length) % SLIDES.length;
+        const s = SLIDES[currentSlide];
+        if (heroBox) heroBox.style.backgroundImage = `url('${s.bg}')`;
+        if (heroTag) heroTag.textContent = s.tag;
+        if (heroTitle) heroTitle.innerHTML = s.title;
+        if (heroDesc) heroDesc.innerHTML = s.desc;
+        heroDots.forEach((d, i) => d.classList.toggle('active', i === currentSlide));
+      };
+
+      heroDots.forEach(dot => dot.addEventListener('click', () => goSlide(Number(dot.dataset.slide || 0))));
+      setInterval(() => goSlide(currentSlide + 1), 5000);
+
+      let activeDept = 'all';
+      let queryText = '';
+      const catTiles = document.querySelectorAll('.cat-tile');
+      const deptBlocks = document.querySelectorAll('.dept-block');
+      const noProductsMsg = document.getElementById('noProductsMsg');
+
+      const applyFilters = () => {
+        showStorefront();
+        const q = queryText.trim().toLowerCase();
+        let totalVisible = 0;
+
+        deptBlocks.forEach(block => {
+          const dept = block.dataset.dept || '';
+          const matchesDept = activeDept === 'all' || activeDept === dept;
+          const cards = block.querySelectorAll('.prod-card');
+          let visibleCount = 0;
+
+          cards.forEach(card => {
+            const name = card.dataset.name || '';
+            const show = matchesDept && (!q || name.includes(q) || dept.toLowerCase().includes(q));
+            card.style.display = show ? '' : 'none';
+            if (show) visibleCount += 1;
+          });
+
+          block.style.display = visibleCount > 0 ? '' : 'none';
+          totalVisible += visibleCount;
+        });
+
+        if (noProductsMsg) noProductsMsg.style.display = totalVisible === 0 ? 'block' : 'none';
+      };
+
+      catTiles.forEach(tile => {
+        tile.addEventListener('click', () => {
+          activeDept = tile.dataset.cat || 'all';
+          catTiles.forEach(t => t.classList.toggle('active', t === tile));
+          applyFilters();
+        });
+      });
+
+      const searchForm = document.getElementById('searchForm');
+      const searchInput = document.getElementById('searchInput');
+      searchForm?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        queryText = searchInput?.value || '';
+        applyFilters();
+      });
+      searchInput?.addEventListener('input', () => {
+        queryText = searchInput.value;
+        applyFilters();
+      });
+
+      let totalSecs = (4 * 3600) + (25 * 60) + 18;
+      const cdH = document.getElementById('cdH');
+      const cdM = document.getElementById('cdM');
+      const cdS = document.getElementById('cdS');
+      const pad2 = (n) => String(n).padStart(2, '0');
+
+      const renderCountdown = () => {
+        if (totalSecs <= 0) totalSecs = 6 * 3600;
+        const h = Math.floor(totalSecs / 3600);
+        const m = Math.floor((totalSecs % 3600) / 60);
+        const s = totalSecs % 60;
+        if (cdH) cdH.textContent = pad2(h);
+        if (cdM) cdM.textContent = pad2(m);
+        if (cdS) cdS.textContent = pad2(s);
+        totalSecs -= 1;
+      };
+      renderCountdown();
+      setInterval(renderCountdown, 1000);
+
+      const ratingForm = document.getElementById('ratingForm');
+      const reviewsGrid = document.getElementById('reviewsGrid');
+      const avgRatingBadge = document.getElementById('avgRatingBadge');
+      const ratingScores = [5.0, 5.0, 4.8];
+
+      ratingForm?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const nameEl = document.getElementById('revName');
+        const starsEl = document.getElementById('revStars');
+        const textEl = document.getElementById('revText');
+        const reviewer = (nameEl?.value || '').trim();
+        const stars = Number(starsEl?.value || 5);
+        const comment = (textEl?.value || '').trim();
+        if (!reviewer || !comment) return;
+
+        ratingScores.push(stars);
+        const avg = (ratingScores.reduce((a, b) => a + b, 0) / ratingScores.length).toFixed(1);
+        if (avgRatingBadge) avgRatingBadge.textContent = `Average: ${avg} / 5`;
+
+        const starIcons = '★'.repeat(stars) + '☆'.repeat(5 - stars);
+        const initial = reviewer.charAt(0).toUpperCase() || 'U';
+        const article = document.createElement('article');
+        article.className = 'review-card';
+        article.innerHTML = `
+          <div class="review-author-row">
+            <div class="review-avatar-circle" style="display:grid;place-items:center;background:var(--navy);color:var(--gold-bright);font-weight:700;">${initial}</div>
+            <div>
+              <strong style="font-size:0.9rem;display:block;">${reviewer}</strong>
+              <span class="stars-text">${starIcons} (${stars}.0)</span>
+            </div>
+          </div>
+          <p style="margin:0;font-size:0.86rem;color:var(--text-muted);">“${comment}”</p>
+        `;
+        reviewsGrid?.prepend(article);
+        ratingForm.reset();
+      });
+
+      document.querySelectorAll('.faq-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          btn.parentElement?.classList.toggle('open');
+        });
+      });
+
+      const aiDrawer = document.getElementById('aiDrawer');
+      const aiToggleBtn = document.getElementById('aiToggleBtn');
+      const aiCloseBtn = document.getElementById('aiCloseBtn');
+      const aiForm = document.getElementById('aiForm');
+      const aiInput = document.getElementById('aiInput');
+      const aiBody = document.getElementById('aiBody');
+
+      aiToggleBtn?.addEventListener('click', () => aiDrawer?.classList.toggle('open'));
+      aiCloseBtn?.addEventListener('click', () => aiDrawer?.classList.remove('open'));
+
+      const addChatMsg = (text, sender) => {
+        if (!aiBody) return;
+        const el = document.createElement('div');
+        el.className = sender === 'user' ? 'msg-user' : 'msg-bot';
+        el.textContent = text;
+        aiBody.appendChild(el);
+        aiBody.scrollTop = aiBody.scrollHeight;
+      };
+
+      const respondFromStore = (question) => {
+        const q = question.trim().toLowerCase();
+
+        if (/\b(owner|personal|address|cnic|password|bank|private|who owns|malik)\b/i.test(q) || q.includes('پرسنل') || q.includes('ذاتی')) {
+          return 'Main kisi ki bhi personal ya private detail share nahi kar sakta. Aap mujh se hamare products, unki details, price, stock availability, ya Pakistan delivery ke baray mein pooch sakte hain.';
+        }
+
+        const isGreeting = /\b(salam|assalam|hi|hello|hey|aoa)\b/i.test(q) || q.includes('سلام') || q.includes('حال');
+        if (isGreeting && !/\b(watch|clock|suit|dress|tunic|shawl|boot|shoe|sneaker|hoodie|bag|belt|wallet|sling|vase|basket|cushion|tray|price|rate|stock|maal|delivery|about)\b/i.test(q)) {
+          return 'Wa Alaikum Assalam! Main bilkul theek hoon, shukriya. Aap kaise hain? Batayein, aapko kis product ki detail, price, ya stock ke baray mein jaanna hai?';
+        }
+
+        if (/\b(about|story|company|brand)\b/i.test(q)) {
+          return `Hamare brand aur quality ke baray mein aap About page (${SITE_PAGES.about}) par parh sakte hain.`;
+        }
+
+        if (/\b(total stock|how much stock|all stock|maal|kitna maal)\b/i.test(q) || q.includes('مال')) {
+          const totalUnits = PRODUCTS.reduce((sum, p) => sum + p.stock, 0);
+          return `Is waqt hamare catalog mein total ${PRODUCTS.length} items aur ${totalUnits} units stock mein mojood hain. Kisi specific product ka naam likhein to uska exact stock aur rate bata doon.`;
+        }
+
+        if (/\b(deliver|delivery|shipping|online|pakistan|city|shehar)\b/i.test(q) || q.includes('پہنچا') || q.includes('پاکستان') || q.includes('ڈیلیوری')) {
+          return `Ji haan, hamara store online hai aur hum Pakistan mein jahan aap kahein wahan order deliver kar sakte hain. Daraz link: ${DARAZ_URL}`;
+        }
+
+        const words = q.split(/[^a-z0-9]+/).filter(w => w.length > 2);
+        const matches = PRODUCTS.filter(p => {
+          const hay = `${p.name} ${p.dept} ${p.desc}`.toLowerCase();
+          return words.some(w => hay.includes(w));
+        });
+
+        if (matches.length > 0) {
+          return matches.slice(0, 3).map(m =>
+            `${m.name} (${m.dept}) — ${m.desc} | Rate: PKR ${m.price.toLocaleString()} (Old: PKR ${m.old.toLocaleString()}) | Stock: ${m.stock} units available.`
+          ).join('\n\n') + `\nDaraz: ${DARAZ_URL}`;
+        }
+
+        if (q.includes('daraz')) {
+          return `Hamara Daraz store link yeh hai: ${DARAZ_URL}`;
+        }
+
+        return 'Main aapke store ke products, unki details, price, stock quantity, aur Pakistan delivery ke baray mein bata sakta hoon. Categories: Watches & Clocks, Women, Kids & Footwear, Accessories, aur Home Essentials.';
+      };
+
+      aiForm?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const text = (aiInput?.value || '').trim();
+        if (!text) return;
+        addChatMsg(text, 'user');
+        addChatMsg(respondFromStore(text), 'bot');
+        if (aiInput) aiInput.value = '';
+      });
+
+      if (window.lucide) window.lucide.createIcons();
+    })();
+  </script>
+</body>
+</html>
